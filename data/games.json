@@ -1,11 +1,11 @@
 {
-  "lastSync": "2026-11-29T12:43:49.459Z",
+  "lastSync": "2026-11-30T14:39:21.977Z",
   "games": [
     {
       "appid": 359550,
       "name": "Tom Clancy's Rainbow Six Siege",
       "playtime_forever_min": 73616,
-      "playtime_2weeks_min": 34,
+      "playtime_2weeks_min": 0,
       "rtime_last_played": 1794759819,
       "img_icon_url": "624745d333ac54aedb1ee911013e2edb7722550e",
       "totalAchievements": 48,
@@ -3486,9 +3486,9 @@
     {
       "appid": 431960,
       "name": "Wallpaper Engine",
-      "playtime_forever_min": 9420,
-      "playtime_2weeks_min": 631,
-      "rtime_last_played": 1795819582,
+      "playtime_forever_min": 9421,
+      "playtime_2weeks_min": 633,
+      "rtime_last_played": 1795967967,
       "img_icon_url": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d",
       "totalAchievements": 17,
       "unlockedAchievements": 5,
@@ -37673,7 +37673,7 @@
       "appid": 1244090,
       "name": "Sea of Stars: Sunset Edition",
       "playtime_forever_min": 124,
-      "playtime_2weeks_min": 109,
+      "playtime_2weeks_min": 63,
       "rtime_last_played": 1795823406,
       "img_icon_url": "529d0f064196911482aeeb8f42ffcc1ff77fed67",
       "totalAchievements": 54,
