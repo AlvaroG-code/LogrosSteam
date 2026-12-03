@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-01T22:01:04.456Z",
+  "lastSync": "2026-12-03T03:15:05.921Z",
   "games": [
     {
       "appid": 359550,
@@ -3487,7 +3487,7 @@
       "appid": 431960,
       "name": "Wallpaper Engine",
       "playtime_forever_min": 9421,
-      "playtime_2weeks_min": 633,
+      "playtime_2weeks_min": 597,
       "rtime_last_played": 1795967967,
       "img_icon_url": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d",
       "totalAchievements": 17,
