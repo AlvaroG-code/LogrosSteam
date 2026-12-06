@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-05T12:43:22.694Z",
+  "lastSync": "2026-12-06T12:42:33.772Z",
   "games": [
     {
       "appid": 359550,
@@ -37672,9 +37672,9 @@
     {
       "appid": 1244090,
       "name": "Sea of Stars: Sunset Edition",
-      "playtime_forever_min": 124,
-      "playtime_2weeks_min": 63,
-      "rtime_last_played": 1795823406,
+      "playtime_forever_min": 160,
+      "playtime_2weeks_min": 100,
+      "rtime_last_played": 1796508690,
       "img_icon_url": "529d0f064196911482aeeb8f42ffcc1ff77fed67",
       "totalAchievements": 54,
       "unlockedAchievements": 2,
