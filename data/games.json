@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-08T14:58:33.612Z",
+  "lastSync": "2026-12-09T17:27:22.214Z",
   "games": [
     {
       "appid": 359550,
@@ -1531,9 +1531,9 @@
     {
       "appid": 578080,
       "name": "PUBG: BATTLEGROUNDS",
-      "playtime_forever_min": 35244,
-      "playtime_2weeks_min": 0,
-      "rtime_last_played": 1783953790,
+      "playtime_forever_min": 35342,
+      "playtime_2weeks_min": 98,
+      "rtime_last_played": 1796836498,
       "img_icon_url": "609f27278aa70697c13bf99f32c5a0248c381f9d",
       "totalAchievements": 37,
       "unlockedAchievements": 29,
@@ -3486,9 +3486,9 @@
     {
       "appid": 431960,
       "name": "Wallpaper Engine",
-      "playtime_forever_min": 9430,
-      "playtime_2weeks_min": 144,
-      "rtime_last_played": 1796637823,
+      "playtime_forever_min": 9611,
+      "playtime_2weeks_min": 324,
+      "rtime_last_played": 1796776740,
       "img_icon_url": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d",
       "totalAchievements": 17,
       "unlockedAchievements": 5,
