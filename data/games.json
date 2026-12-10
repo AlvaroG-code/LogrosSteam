@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-09T17:27:22.214Z",
+  "lastSync": "2026-12-10T19:00:31.609Z",
   "games": [
     {
       "appid": 359550,
@@ -1531,9 +1531,9 @@
     {
       "appid": 578080,
       "name": "PUBG: BATTLEGROUNDS",
-      "playtime_forever_min": 35342,
-      "playtime_2weeks_min": 98,
-      "rtime_last_played": 1796836498,
+      "playtime_forever_min": 35359,
+      "playtime_2weeks_min": 114,
+      "rtime_last_played": 1796837494,
       "img_icon_url": "609f27278aa70697c13bf99f32c5a0248c381f9d",
       "totalAchievements": 37,
       "unlockedAchievements": 29,
