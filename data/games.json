@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-13T18:34:07.765Z",
+  "lastSync": "2026-12-14T20:07:28.199Z",
   "games": [
     {
       "appid": 359550,
@@ -36141,13 +36141,13 @@
     {
       "appid": 5152560,
       "name": "Quadrillion Carrots",
-      "playtime_forever_min": 264,
-      "playtime_2weeks_min": 264,
-      "rtime_last_played": 1797181272,
+      "playtime_forever_min": 311,
+      "playtime_2weeks_min": 311,
+      "rtime_last_played": 1797277689,
       "img_icon_url": "afe01ed4162ebd986192a8f20af21610f9875e3f",
       "totalAchievements": 32,
-      "unlockedAchievements": 16,
-      "percent": 50,
+      "unlockedAchievements": 18,
+      "percent": 56,
       "completed": false,
       "achievements": [
         {
@@ -36228,8 +36228,8 @@
           "description": "Sell all the carrots from Cave",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5152560/f575f4d722fb39a0afe667dd8392965131d66f8e.jpg",
           "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5152560/a7279c4c9d279cb2bc118e022941ebef736c9515.jpg",
-          "achieved": false,
-          "unlocktime": 0
+          "achieved": true,
+          "unlocktime": 1797197233
         },
         {
           "name": "ACH_SELL_ALL_CARROTS_MAZE",
@@ -36273,8 +36273,8 @@
           "description": "Fully upgrade all robot types",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5152560/921b04b1b5c182e00af3874e1077a4ee2676d2f0.jpg",
           "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5152560/bdd12877b94a19f783dc1c431239afd55a390edb.jpg",
-          "achieved": false,
-          "unlocktime": 0
+          "achieved": true,
+          "unlocktime": 1797196601
         },
         {
           "name": "ACH_USE_FIRST_AIRSTRIKE",
