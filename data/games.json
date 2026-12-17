@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-16T14:58:00.700Z",
+  "lastSync": "2026-12-17T10:38:45.640Z",
   "games": [
     {
       "appid": 359550,
@@ -30330,11 +30330,228 @@
       "playtime_2weeks_min": 0,
       "rtime_last_played": 1774725276,
       "img_icon_url": "eb66a8cb52165274c84cae6526205065d13119d5",
-      "totalAchievements": null,
-      "unlockedAchievements": null,
-      "percent": null,
+      "totalAchievements": 24,
+      "unlockedAchievements": 0,
+      "percent": 0,
       "completed": false,
-      "achievements": []
+      "achievements": [
+        {
+          "name": "CompleteTraining",
+          "displayName": "This is my Rifle, this is my Gun",
+          "description": "Complete basic training",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/16af5b3e435383868e08c58d28a2d41a60758b27.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/9f10edbf96e55c061d92c62b7f7360a698dc51b2.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "MicCheck",
+          "displayName": "Is this thing on?",
+          "description": "Change to the squad mic channel and say something nice",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/49cc1a302defc0ed2e0fbd2ef139a2f76b0f1184.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/b1dec65390e79f85ed1cc4fef6d76d60e2a245e6.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "JoinCompany",
+          "displayName": "One of us...",
+          "description": "Join or create a Company",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/514d3dcbc0b691dc9051efc41e5dbfcca448cd36.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/46755cc5fdcb4ec51f2541e1686d677aa0280faf.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "FirstRevive",
+          "displayName": "Just a flesh wound",
+          "description": "Revive a friendly player",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/0296455a6842e121d3a091079014ec4a1fbdbac2.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/c9be064fb593e491b0ee4dbffc79ad6286ebdefe.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "MedicRevives",
+          "displayName": "Medic!",
+          "description": "Revive 100 friendly players as a medic",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/4717d9b98a1f98c6114c361be49cfcd896136c5e.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/737fdd04be7484dba4b2eebaec96a3a28f65c707.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ProvideAmmo",
+          "displayName": "A friend in need...",
+          "description": "As a rifleman, provide 1000 ammo to your squadmates",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/d0f26c90636d85e4af0dd16b394c50ae7522aeec.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/4b245cca59ed7b9381851075ab074a526add8b8f.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ResupplyFOB",
+          "displayName": "Supplies Mothatrucka!",
+          "description": "Unload 200,000 supplies from vehicles to friendly FOBs",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/6381a294c508f1b93de64fe172be1b09413804bc.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/fcc74145ee14fef5db1c9b9247bede631cfe6215.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "SuperFOB",
+          "displayName": "Super FOB",
+          "description": "As a squad, have 20 or more deployables fully built at one time",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/5ca21d4288b6764cde84638a0cae9b27cf9d16e9.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/25b097d956fb13ac321bcb2811a16f821527383e.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "BuildFOB",
+          "displayName": "Building for success",
+          "description": "As a squad leader, place a Radio, HAB, and Ammo Crate for your squad to build",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/23e755979fe8b1af49898da947d1e3864cc7f7c8.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/a034ec42ecfcdc390d0fe71ad98b40befdae20df.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "TravelOnFoot",
+          "displayName": "Walking Simulator",
+          "description": "Travel 1,000,000 meters on foot",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/033e3dc4224ad3afe9400e0b067374db72853b11.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/e28b2d8ef324cf84b34e16dc4e483338d038ea0c.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "TravelDriving",
+          "displayName": "Highway to Hell",
+          "description": "Drive for a total of 666 kilometers in any ground vehicle",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/1d487e646275cc2a83bf4ca9356a55ac1ff7f425.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/a771464a34f30732502bb49e2e3235e247a8f1d2.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "TimeInAir",
+          "displayName": "Fortunate Son",
+          "description": "Fly for a total of 333 minutes in any helicopter as a pilot or passenger",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/1b41dcea07ccf6af0e32ab38233c0afdd5e527a9.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/4c598b217131d990ddf09e909ca41e4e54a02c6e.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "PointCaptures",
+          "displayName": "Pointman",
+          "description": "Participate in capturing 5 control points",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/ea58445f49bb2fe6108a2a3b6f3a1f876cffd1ab.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/653b97e9a17f57f3ab6d9c606323f98afee8ac38.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "FullSquadCaptures",
+          "displayName": "A-TEAM",
+          "description": "In a full squad of nine, participate in capturing 50 control points",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/3a1a7626455dd491d2007ba21e0712f3aa09c3d0.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/080c435308a75d54c7f148a40080f0b3ec882237.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "PlayFireteam",
+          "displayName": "On Tour",
+          "description": "Play and complete 10 Fireteam missions",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/c5734562dba3d2724fca6079c0cd3075cac53559.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/c6b5fbf4a18090c24743302d459284c7a882d56f.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "WinFireteamFast",
+          "displayName": "Fireteam Bravo",
+          "description": "Complete any Fireteam mission within 20 minutes",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/afab118025d34b64b196efdd73530479f20a1ed5.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/49c1ca81c83cbb9ded307192082efc6ca05a0854.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "WinFireteamHard",
+          "displayName": "Warfare",
+          "description": "Complete any Fireteam mission on One Life difficulty",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/b6eb08f0b373f1541dc4f73388e4fbf46d6cc07c.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/985282b5ac3cbf5a1c3fa4b770d64cd7d507af84.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "WinMatch",
+          "displayName": "Acta Non Verba",
+          "description": "Win any multiplayer match",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/b522a7d6e633fc37a082a0a62142f183384c7a7c.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/067abc828f0e10044c42a7814707aac35b28d7ce.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "QuickplayMatch",
+          "displayName": "Rolling the dice",
+          "description": "Join and finish 3 matches on any server through quickplay",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/f9e2de29b86c03d6df7a1637152be18d18ffe3f5.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/f3bdcd5d3f523f51c361bf7834b60bd3897f14de.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "WinMatchesUSA",
+          "displayName": "Be All That You Can Be",
+          "description": "Win 10 matches as the US Army",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/ac19d36d95974825f0154ddd312077696c5e134b.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/f4aad245b1d177816b5e5f66fd19fdda16273a3e.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "WinMatchesMEI",
+          "displayName": "Rebels with a cause",
+          "description": "Win 10 matches as the Insurgents",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/3ead8bf6630d88629717bdca84d64dd50be05842.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/52d13f8db3c5a56decacf92cf368994156fcd913.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "WinMatches",
+          "displayName": "24k",
+          "description": "Win 24 multiplayer matches",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/9a6c6f48e1f3b154d11ad0ce917875f0f1bce010.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/b63cac379bbc721f9ac6b6c7a2e62ee48dd83e93.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "PlayMatches",
+          "displayName": "Squad Veteran",
+          "description": "Play and complete 100 multiplayer matches",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/4bd5232b44909e49a89c2dffde8dfd1139da744f.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/8bfa9c053c9124372de83fc0fc73bd58c67c4bac.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "PlayAllRoles",
+          "displayName": "Roleplay",
+          "description": "Finish a match as each of the following roles: Squad Leader, Rifleman, Autorifleman, Machine Gunner, Medic, Grenadier, Engineer, Light AT, Heavy AT, Crewman",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/f27dc5d8fdc0ff7a6876f13d32d6cacf5182ee5d.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/c8052165b2719839ef0280134f4db7f3dcb763c3.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        }
+      ]
     },
     {
       "appid": 1097150,
