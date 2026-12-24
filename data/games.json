@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-23T11:00:36.210Z",
+  "lastSync": "2026-12-24T10:59:58.026Z",
   "games": [
     {
       "appid": 359550,
@@ -1532,7 +1532,7 @@
       "appid": 578080,
       "name": "PUBG: BATTLEGROUNDS",
       "playtime_forever_min": 35359,
-      "playtime_2weeks_min": 16,
+      "playtime_2weeks_min": 0,
       "rtime_last_played": 1796837494,
       "img_icon_url": "609f27278aa70697c13bf99f32c5a0248c381f9d",
       "totalAchievements": 37,
@@ -3486,9 +3486,9 @@
     {
       "appid": 431960,
       "name": "Wallpaper Engine",
-      "playtime_forever_min": 9874,
-      "playtime_2weeks_min": 262,
-      "rtime_last_played": 1797116662,
+      "playtime_forever_min": 9876,
+      "playtime_2weeks_min": 264,
+      "rtime_last_played": 1798024129,
       "img_icon_url": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d",
       "totalAchievements": 17,
       "unlockedAchievements": 5,
@@ -31671,348 +31671,15 @@
       ]
     },
     {
-      "appid": 1097150,
-      "name": "Fall Guys",
-      "playtime_forever_min": 626,
-      "playtime_2weeks_min": 0,
-      "rtime_last_played": 1697849424,
-      "img_icon_url": "6c027709b9eb1417c993bc7d513b97b232002368",
-      "totalAchievements": 34,
-      "unlockedAchievements": 17,
-      "percent": 50,
-      "completed": false,
-      "achievements": [
-        {
-          "name": "ACH_GRAB_PLAYER",
-          "displayName": "Amigos para siempre",
-          "description": "Abraza a un Fall Guy",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/8f762c857b26e3ffcaaab3fa61de5b5745efa2fc.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/fac0a6c33747b9baaa2f3524a72ff0e799a0b5bd.jpg",
-          "achieved": true,
-          "unlocktime": 1597098491
-        },
-        {
-          "name": "ACH_QUALIFY_1_ROUND",
-          "displayName": "Un pequeño paso",
-          "description": "Clasifícate en tu primera ronda",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/3d724416fa62a663ada18f5616c61645af3c16af.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/a58c7f11157c6762f9f0b31b6db21e94ca00825e.jpg",
-          "achieved": true,
-          "unlocktime": 1597097526
-        },
-        {
-          "name": "ACH_WIN_1_EPISODE",
-          "displayName": "¡Victoria!",
-          "description": "Gana tu primer episodio",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/0cfac5b17b939eb4fbd0a804e2a3e22900a018da.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/8553e6908572c3a9082a9501c34514b5d5394f14.jpg",
-          "achieved": true,
-          "unlocktime": 1598984517
-        },
-        {
-          "name": "ACH_FALL_10_QUALIFY_RACE",
-          "displayName": "De bruces",
-          "description": "Clasifícate en una ronda de carrera a pesar de caerte más de 10 veces",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/e212b3293c8c9d92c58722ed728ef55673d722fc.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/8e03e64ac0376504d6b9cdaf0fa88185456f5f6a.jpg",
-          "achieved": true,
-          "unlocktime": 1597157656
-        },
-        {
-          "name": "ACH_FASHIONISTA",
-          "displayName": "Fall Guy a la moda",
-          "description": "Desbloquea 50 objetos cosméticos de la tienda",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/cdaff2be293691eeca0c93b907f0a8c383e87d7e.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/d4de0e86c598c490d1adbf998c22c6a05fc50048.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_SHOPPING_SPREE",
-          "displayName": "Compra compulsiva",
-          "description": "Desbloquea 10 objetos cosméticos de la tienda",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/6ae705f06582bfeb5fb6e2a8572cb95fef733a9b.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/6732ba01fdf0f658634157d41edcde7b380ae67b.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_SNOWFLAKE",
-          "displayName": "Copo de nieve",
-          "description": "Equipa tu primer objeto cosmético",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/941c5ae15e1e19ea6d29e4684bf5fb2c98c56712.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/fd7fb1426a6ad807ce70f074b93475f10f58224e.jpg",
-          "achieved": true,
-          "unlocktime": 1597093537
-        },
-        {
-          "name": "ACH_BARGAIN_BUCKET",
-          "displayName": "Cesta de ofertas",
-          "description": "Equipa un color de cuerpo, un estampado, una prenda de disfraz superior y una prenda de disfraz inferior, todo poco común o superior",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/b4247f23803cfdf9263e7ef544a564ef19b1bd40.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/6e3a75672ce9e6e64494f8dfdf477c071b3339d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_MAD_TRENDY",
-          "displayName": "A la última",
-          "description": "Equipa un color de cuerpo, un estampado, una prenda de disfraz superior y una prenda de disfraz inferior, todo raro o superior",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/c692615f8ca4d9aa77541f46de3d4167c57c6f1a.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/20c5b3ac844184352ff29947eb7c5eac8b4988bd.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_HEAD_TURNER",
-          "displayName": "Estilo máximo",
-          "description": "Equipa un color de cuerpo, un estampado, una prenda de disfraz superior y una prenda de disfraz inferior, todo legendario",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/385953a4bd1d3de54e110d42d10262dfe8f83a04.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/20c5b3ac844184352ff29947eb7c5eac8b4988bd.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_CATWALK_MODEL",
-          "displayName": "¡Modo pasarela!",
-          "description": "Equipa tu primer objeto de personalización legendario",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/5b18fb71ef8a0db78dd66e4d65f2b5d7cdb1d596.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/60d773502467b47665e739ce070f72e0ab28b7ef.jpg",
-          "achieved": true,
-          "unlocktime": 1598983992
-        },
-        {
-          "name": "ACH_FAME_TIER_1",
-          "displayName": "Prometedor",
-          "description": "Alcanza el nivel 10 de fama durante una temporada",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/97e90e90e9a9d13d4b11ab5ae92a5b6fab427366.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/5a084452b9c4c3c2cb48c6b64290ed67aff91a58.jpg",
-          "achieved": true,
-          "unlocktime": 1597186392
-        },
-        {
-          "name": "ACH_FAME_TIER_2",
-          "displayName": "Nombre conocido",
-          "description": "Alcanza el nivel 25 de fama durante una temporada",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/bfefc104137d24bc0a2262c67a714c029fbaf91f.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/36ba40b9e204bd89b223bd842fd3fcacaf31c2f5.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_FAME_TIER_3",
-          "displayName": "Estrella del show",
-          "description": "Alcanza el nivel 40 de fama durante una temporada",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/0730e8e013d49edfd5048ff8f91416c19ca1198d.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/de97a19c18a887fde1cf99e9ffebea62a289e020.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_FLAWLESS_VICTORY",
-          "displayName": "Perfecto",
-          "description": "Califica sin caer una vez",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/2929d781ff65bc163bff2d1fd4da154bc7cc8e72.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/95a55d9475f847c0da01792274c3665bde207a6b.jpg",
-          "achieved": true,
-          "unlocktime": 1597101048
-        },
-        {
-          "name": "ACH_RACING_TIER_1",
-          "displayName": "Líder del pelotón",
-          "description": "Consigue el primer puesto en una ronda de carrera",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/a830ebaa8176e37a4ec366ca57d79e48d384d52b.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/a92157dc5046b91ab408cefcb9978bf0bb29771a.jpg",
-          "achieved": true,
-          "unlocktime": 1597186571
-        },
-        {
-          "name": "ACH_RACING_TIER_2",
-          "displayName": "A todo gas",
-          "description": "Consigue el primer puesto en una ronda de carrera 5 veces",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/177c3c4d47555491bc9fa4b6598611c229780593.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/3ba6e94376980a4b266bf718c894bcc2d2bc5a32.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_RACING_TIER_3",
-          "displayName": "Estrella del circuito",
-          "description": "Consigue el primer puesto en una ronda de carrera 20 veces",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/1e247d2ab5ad67b41b1273d4c988a7f5fd375d3c.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/8dbe4e0801d91dbd5ea243a26848cc204e602ab7.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_INFALLIBLE",
-          "displayName": "Infalible",
-          "description": "Gana 5 episodios seguidos",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/2ce3c92cf67d1b5011004ec578a75f90211de3bf.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/4c3feb253ca68cb46bb65e59130d932c4bce1941.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_WIN_EPISODES_TIER_2",
-          "displayName": "De primer orden",
-          "description": "Gana 7 episodios",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/c0a16886e30584db9cc79f888dfa7645417c02b9.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/18a2a43ded739f708fd3d2cc5cfda0109e0e42fc.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_WIN_EPISODES_TIER_3",
-          "displayName": "Oro puro",
-          "description": "Gana 20 episodios",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/4c66e42104a71988f28da21e53044173cad8a587.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/8ffe4152b3251c155d7c4ad887a36484620325fa.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_QUALIFY_ROUND_TIER_2",
-          "displayName": "Un gran salto",
-          "description": "Clasifícate en 100 rondas",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/6fedec6cf154e16bd06654e66923f50ddc13ca9f.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/deb783d2b72e9d5769389c3303c04a108dcaf719.jpg",
-          "achieved": true,
-          "unlocktime": 1697846452
-        },
-        {
-          "name": "ACH_QUALIFY_ROUND_TIER_3",
-          "displayName": "Veteranía",
-          "description": "Clasifícate en 500 rondas",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/df23806be92e610617669251d9986fd18c7b6013.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/a823ea118f9789df30a503a819361f9d83f3bc0e.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_SHOW_OFF",
-          "displayName": "Presumido",
-          "description": "Gana un episodio con una celebración personalizada equipada",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/47e918286a11ce57e3b03cb682654e8875892fda.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/5e5001e2ce9d9501079496a76c30b467801fa4bd.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_SQUAD_GOALS",
-          "displayName": "Objetivos de equipo",
-          "description": "Gana un episodio como parte de un grupo de 3 o más jugadores",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/c27f2694add6a076d5d16052b18ef70a1d49e0ff.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/3061e207fc24297c34379c7382b96526e888b8fd.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_DOWN_TO_THE_WIRE",
-          "displayName": "Por los pelos",
-          "description": "Clasifícate después de que una ronda entre en tiempo extra",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/90ef4df8e426dffa3387e1057923e4bde3276956.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/453abc9a85248af827f51b8e0919c7d8e729b562.jpg",
-          "achieved": true,
-          "unlocktime": 1597097662
-        },
-        {
-          "name": "ACHI_BARELY_MADE_IT",
-          "displayName": "Mínimo esfuerzo",
-          "description": "Clasifícate en un juego por equipos con una puntuación de 1",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/1926f6c17321b510c7cccb8bdbe81ca75d5bb03f.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/9a7991d5fb0bf69a25daa312443991d4940ecbb5.jpg",
-          "achieved": true,
-          "unlocktime": 1597141602
-        },
-        {
-          "name": "ACH_BIG_TEASE",
-          "displayName": "Provocador",
-          "description": "Realiza un gesto justo antes de llegar en primer lugar en una ronda de carrera",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/bcb92a8cc06392bc908ee53f81d92f5ea2052172.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/e5d4149ce951b8a7555b7fd5fb47a2306b668ea4.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_BIG_AIR",
-          "displayName": "Tiempo de vuelo",
-          "description": "Suma una 1 hora de tiempo total cayendo",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/56740ad4f3907a06a4996f7533a211b750742799.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/681de0cbd2f10d10da32ff2a12e9d6070341477a.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "ACH_STUMBLE_CHUMS",
-          "displayName": "Gente que se cae",
-          "description": "Choca con otros Fall Guys 1000 veces en total",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/334ed948653a64916e990511c22ddcf744d0b6b4.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/67b97c2d89a2eee03fe509a123598677510fc196.jpg",
-          "achieved": true,
-          "unlocktime": 1597101591
-        },
-        {
-          "name": "ACH_STYLE_POINTS",
-          "displayName": "Puntos por estilo",
-          "description": "Cae durante al menos 3 segundos antes de aterrizar de cabeza",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/2e3edc7469ff41899c1089db6ff0ea7bc8be7d3e.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/2f75941f0e92be9c6b2c0e72e8fe34a55415c299.jpg",
-          "achieved": true,
-          "unlocktime": 1697847929
-        },
-        {
-          "name": "ACH_BIG_BULLY",
-          "displayName": "Abusón",
-          "description": "Derriba a alguien",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/126fc7a3ed8d39b50e631babd615e292ff705669.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/3939d57f1ed334f132e97bbb7c5dad0ece8643d9.jpg",
-          "achieved": true,
-          "unlocktime": 1597099522
-        },
-        {
-          "name": "ACH_TROUBLEMAKER",
-          "displayName": "Liante",
-          "description": "Choca con 3 personas mientras ruedas por el suelo antes de levantarte",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/7b106815100483b54d50b5fd72b2a22a3742ebd9.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/72906a70af5ccb786092484cc28ec674d6c51363.jpg",
-          "achieved": true,
-          "unlocktime": 1597097262
-        },
-        {
-          "name": "ACH_FALL_THROTTLE",
-          "displayName": "Caída libre",
-          "description": "Alcanza la velocidad terminal",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/d24b693833335e41e966a043477af7da81d5b577.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/6bfbfc2ad461568f269a0f30533578ece9bbdc6a.jpg",
-          "achieved": true,
-          "unlocktime": 1597141414
-        }
-      ]
-    },
-    {
-      "appid": 7210,
-      "name": "Runaway: A Road Adventure",
-      "playtime_forever_min": 589,
-      "playtime_2weeks_min": 0,
-      "rtime_last_played": 1612928648,
-      "img_icon_url": "d13fcf2099c5c7b671cfcfa27726ccdc0207fd03",
-      "totalAchievements": null,
-      "unlockedAchievements": null,
-      "percent": null,
-      "completed": false,
-      "achievements": []
-    },
-    {
       "appid": 1244090,
       "name": "Sea of Stars: Sunset Edition",
-      "playtime_forever_min": 575,
-      "playtime_2weeks_min": 336,
-      "rtime_last_played": 1797346309,
+      "playtime_forever_min": 627,
+      "playtime_2weeks_min": 388,
+      "rtime_last_played": 1798075775,
       "img_icon_url": "529d0f064196911482aeeb8f42ffcc1ff77fed67",
       "totalAchievements": 54,
-      "unlockedAchievements": 5,
-      "percent": 9,
+      "unlockedAchievements": 6,
+      "percent": 11,
       "completed": false,
       "achievements": [
         {
@@ -32039,8 +31706,8 @@
           "description": "",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1244090/5a77a9a4a554abe777c43f5868c9fdf1b5afa96e.jpg",
           "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1244090/6e0465d039155078f977230b312f987c27c2098b.jpg",
-          "achieved": false,
-          "unlocktime": 0
+          "achieved": true,
+          "unlocktime": 1798074642
         },
         {
           "name": "SOS_ACHIEVEMENT_4",
@@ -32502,6 +32169,339 @@
           "unlocktime": 0
         }
       ]
+    },
+    {
+      "appid": 1097150,
+      "name": "Fall Guys",
+      "playtime_forever_min": 626,
+      "playtime_2weeks_min": 0,
+      "rtime_last_played": 1697849424,
+      "img_icon_url": "6c027709b9eb1417c993bc7d513b97b232002368",
+      "totalAchievements": 34,
+      "unlockedAchievements": 17,
+      "percent": 50,
+      "completed": false,
+      "achievements": [
+        {
+          "name": "ACH_GRAB_PLAYER",
+          "displayName": "Amigos para siempre",
+          "description": "Abraza a un Fall Guy",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/8f762c857b26e3ffcaaab3fa61de5b5745efa2fc.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/fac0a6c33747b9baaa2f3524a72ff0e799a0b5bd.jpg",
+          "achieved": true,
+          "unlocktime": 1597098491
+        },
+        {
+          "name": "ACH_QUALIFY_1_ROUND",
+          "displayName": "Un pequeño paso",
+          "description": "Clasifícate en tu primera ronda",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/3d724416fa62a663ada18f5616c61645af3c16af.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/a58c7f11157c6762f9f0b31b6db21e94ca00825e.jpg",
+          "achieved": true,
+          "unlocktime": 1597097526
+        },
+        {
+          "name": "ACH_WIN_1_EPISODE",
+          "displayName": "¡Victoria!",
+          "description": "Gana tu primer episodio",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/0cfac5b17b939eb4fbd0a804e2a3e22900a018da.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/8553e6908572c3a9082a9501c34514b5d5394f14.jpg",
+          "achieved": true,
+          "unlocktime": 1598984517
+        },
+        {
+          "name": "ACH_FALL_10_QUALIFY_RACE",
+          "displayName": "De bruces",
+          "description": "Clasifícate en una ronda de carrera a pesar de caerte más de 10 veces",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/e212b3293c8c9d92c58722ed728ef55673d722fc.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/8e03e64ac0376504d6b9cdaf0fa88185456f5f6a.jpg",
+          "achieved": true,
+          "unlocktime": 1597157656
+        },
+        {
+          "name": "ACH_FASHIONISTA",
+          "displayName": "Fall Guy a la moda",
+          "description": "Desbloquea 50 objetos cosméticos de la tienda",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/cdaff2be293691eeca0c93b907f0a8c383e87d7e.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/d4de0e86c598c490d1adbf998c22c6a05fc50048.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_SHOPPING_SPREE",
+          "displayName": "Compra compulsiva",
+          "description": "Desbloquea 10 objetos cosméticos de la tienda",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/6ae705f06582bfeb5fb6e2a8572cb95fef733a9b.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/6732ba01fdf0f658634157d41edcde7b380ae67b.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_SNOWFLAKE",
+          "displayName": "Copo de nieve",
+          "description": "Equipa tu primer objeto cosmético",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/941c5ae15e1e19ea6d29e4684bf5fb2c98c56712.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/fd7fb1426a6ad807ce70f074b93475f10f58224e.jpg",
+          "achieved": true,
+          "unlocktime": 1597093537
+        },
+        {
+          "name": "ACH_BARGAIN_BUCKET",
+          "displayName": "Cesta de ofertas",
+          "description": "Equipa un color de cuerpo, un estampado, una prenda de disfraz superior y una prenda de disfraz inferior, todo poco común o superior",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/b4247f23803cfdf9263e7ef544a564ef19b1bd40.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/6e3a75672ce9e6e64494f8dfdf477c071b3339d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_MAD_TRENDY",
+          "displayName": "A la última",
+          "description": "Equipa un color de cuerpo, un estampado, una prenda de disfraz superior y una prenda de disfraz inferior, todo raro o superior",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/c692615f8ca4d9aa77541f46de3d4167c57c6f1a.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/20c5b3ac844184352ff29947eb7c5eac8b4988bd.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_HEAD_TURNER",
+          "displayName": "Estilo máximo",
+          "description": "Equipa un color de cuerpo, un estampado, una prenda de disfraz superior y una prenda de disfraz inferior, todo legendario",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/385953a4bd1d3de54e110d42d10262dfe8f83a04.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/20c5b3ac844184352ff29947eb7c5eac8b4988bd.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_CATWALK_MODEL",
+          "displayName": "¡Modo pasarela!",
+          "description": "Equipa tu primer objeto de personalización legendario",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/5b18fb71ef8a0db78dd66e4d65f2b5d7cdb1d596.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/60d773502467b47665e739ce070f72e0ab28b7ef.jpg",
+          "achieved": true,
+          "unlocktime": 1598983992
+        },
+        {
+          "name": "ACH_FAME_TIER_1",
+          "displayName": "Prometedor",
+          "description": "Alcanza el nivel 10 de fama durante una temporada",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/97e90e90e9a9d13d4b11ab5ae92a5b6fab427366.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/5a084452b9c4c3c2cb48c6b64290ed67aff91a58.jpg",
+          "achieved": true,
+          "unlocktime": 1597186392
+        },
+        {
+          "name": "ACH_FAME_TIER_2",
+          "displayName": "Nombre conocido",
+          "description": "Alcanza el nivel 25 de fama durante una temporada",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/bfefc104137d24bc0a2262c67a714c029fbaf91f.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/36ba40b9e204bd89b223bd842fd3fcacaf31c2f5.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_FAME_TIER_3",
+          "displayName": "Estrella del show",
+          "description": "Alcanza el nivel 40 de fama durante una temporada",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/0730e8e013d49edfd5048ff8f91416c19ca1198d.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/de97a19c18a887fde1cf99e9ffebea62a289e020.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_FLAWLESS_VICTORY",
+          "displayName": "Perfecto",
+          "description": "Califica sin caer una vez",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/2929d781ff65bc163bff2d1fd4da154bc7cc8e72.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/95a55d9475f847c0da01792274c3665bde207a6b.jpg",
+          "achieved": true,
+          "unlocktime": 1597101048
+        },
+        {
+          "name": "ACH_RACING_TIER_1",
+          "displayName": "Líder del pelotón",
+          "description": "Consigue el primer puesto en una ronda de carrera",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/a830ebaa8176e37a4ec366ca57d79e48d384d52b.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/a92157dc5046b91ab408cefcb9978bf0bb29771a.jpg",
+          "achieved": true,
+          "unlocktime": 1597186571
+        },
+        {
+          "name": "ACH_RACING_TIER_2",
+          "displayName": "A todo gas",
+          "description": "Consigue el primer puesto en una ronda de carrera 5 veces",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/177c3c4d47555491bc9fa4b6598611c229780593.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/3ba6e94376980a4b266bf718c894bcc2d2bc5a32.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_RACING_TIER_3",
+          "displayName": "Estrella del circuito",
+          "description": "Consigue el primer puesto en una ronda de carrera 20 veces",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/1e247d2ab5ad67b41b1273d4c988a7f5fd375d3c.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/8dbe4e0801d91dbd5ea243a26848cc204e602ab7.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_INFALLIBLE",
+          "displayName": "Infalible",
+          "description": "Gana 5 episodios seguidos",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/2ce3c92cf67d1b5011004ec578a75f90211de3bf.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/4c3feb253ca68cb46bb65e59130d932c4bce1941.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_WIN_EPISODES_TIER_2",
+          "displayName": "De primer orden",
+          "description": "Gana 7 episodios",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/c0a16886e30584db9cc79f888dfa7645417c02b9.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/18a2a43ded739f708fd3d2cc5cfda0109e0e42fc.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_WIN_EPISODES_TIER_3",
+          "displayName": "Oro puro",
+          "description": "Gana 20 episodios",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/4c66e42104a71988f28da21e53044173cad8a587.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/8ffe4152b3251c155d7c4ad887a36484620325fa.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_QUALIFY_ROUND_TIER_2",
+          "displayName": "Un gran salto",
+          "description": "Clasifícate en 100 rondas",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/6fedec6cf154e16bd06654e66923f50ddc13ca9f.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/deb783d2b72e9d5769389c3303c04a108dcaf719.jpg",
+          "achieved": true,
+          "unlocktime": 1697846452
+        },
+        {
+          "name": "ACH_QUALIFY_ROUND_TIER_3",
+          "displayName": "Veteranía",
+          "description": "Clasifícate en 500 rondas",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/df23806be92e610617669251d9986fd18c7b6013.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/a823ea118f9789df30a503a819361f9d83f3bc0e.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_SHOW_OFF",
+          "displayName": "Presumido",
+          "description": "Gana un episodio con una celebración personalizada equipada",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/47e918286a11ce57e3b03cb682654e8875892fda.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/5e5001e2ce9d9501079496a76c30b467801fa4bd.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_SQUAD_GOALS",
+          "displayName": "Objetivos de equipo",
+          "description": "Gana un episodio como parte de un grupo de 3 o más jugadores",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/c27f2694add6a076d5d16052b18ef70a1d49e0ff.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/3061e207fc24297c34379c7382b96526e888b8fd.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_DOWN_TO_THE_WIRE",
+          "displayName": "Por los pelos",
+          "description": "Clasifícate después de que una ronda entre en tiempo extra",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/90ef4df8e426dffa3387e1057923e4bde3276956.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/453abc9a85248af827f51b8e0919c7d8e729b562.jpg",
+          "achieved": true,
+          "unlocktime": 1597097662
+        },
+        {
+          "name": "ACHI_BARELY_MADE_IT",
+          "displayName": "Mínimo esfuerzo",
+          "description": "Clasifícate en un juego por equipos con una puntuación de 1",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/1926f6c17321b510c7cccb8bdbe81ca75d5bb03f.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/9a7991d5fb0bf69a25daa312443991d4940ecbb5.jpg",
+          "achieved": true,
+          "unlocktime": 1597141602
+        },
+        {
+          "name": "ACH_BIG_TEASE",
+          "displayName": "Provocador",
+          "description": "Realiza un gesto justo antes de llegar en primer lugar en una ronda de carrera",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/bcb92a8cc06392bc908ee53f81d92f5ea2052172.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/e5d4149ce951b8a7555b7fd5fb47a2306b668ea4.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_BIG_AIR",
+          "displayName": "Tiempo de vuelo",
+          "description": "Suma una 1 hora de tiempo total cayendo",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/56740ad4f3907a06a4996f7533a211b750742799.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/681de0cbd2f10d10da32ff2a12e9d6070341477a.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "ACH_STUMBLE_CHUMS",
+          "displayName": "Gente que se cae",
+          "description": "Choca con otros Fall Guys 1000 veces en total",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/334ed948653a64916e990511c22ddcf744d0b6b4.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/67b97c2d89a2eee03fe509a123598677510fc196.jpg",
+          "achieved": true,
+          "unlocktime": 1597101591
+        },
+        {
+          "name": "ACH_STYLE_POINTS",
+          "displayName": "Puntos por estilo",
+          "description": "Cae durante al menos 3 segundos antes de aterrizar de cabeza",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/2e3edc7469ff41899c1089db6ff0ea7bc8be7d3e.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/2f75941f0e92be9c6b2c0e72e8fe34a55415c299.jpg",
+          "achieved": true,
+          "unlocktime": 1697847929
+        },
+        {
+          "name": "ACH_BIG_BULLY",
+          "displayName": "Abusón",
+          "description": "Derriba a alguien",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/126fc7a3ed8d39b50e631babd615e292ff705669.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/3939d57f1ed334f132e97bbb7c5dad0ece8643d9.jpg",
+          "achieved": true,
+          "unlocktime": 1597099522
+        },
+        {
+          "name": "ACH_TROUBLEMAKER",
+          "displayName": "Liante",
+          "description": "Choca con 3 personas mientras ruedas por el suelo antes de levantarte",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/7b106815100483b54d50b5fd72b2a22a3742ebd9.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/72906a70af5ccb786092484cc28ec674d6c51363.jpg",
+          "achieved": true,
+          "unlocktime": 1597097262
+        },
+        {
+          "name": "ACH_FALL_THROTTLE",
+          "displayName": "Caída libre",
+          "description": "Alcanza la velocidad terminal",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/d24b693833335e41e966a043477af7da81d5b577.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1097150/6bfbfc2ad461568f269a0f30533578ece9bbdc6a.jpg",
+          "achieved": true,
+          "unlocktime": 1597141414
+        }
+      ]
+    },
+    {
+      "appid": 7210,
+      "name": "Runaway: A Road Adventure",
+      "playtime_forever_min": 589,
+      "playtime_2weeks_min": 0,
+      "rtime_last_played": 1612928648,
+      "img_icon_url": "d13fcf2099c5c7b671cfcfa27726ccdc0207fd03",
+      "totalAchievements": null,
+      "unlockedAchievements": null,
+      "percent": null,
+      "completed": false,
+      "achievements": []
     },
     {
       "appid": 2429640,
