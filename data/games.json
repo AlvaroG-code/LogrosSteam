@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-24T10:59:58.026Z",
+  "lastSync": "2026-12-25T11:11:14.022Z",
   "games": [
     {
       "appid": 359550,
@@ -3486,9 +3486,9 @@
     {
       "appid": 431960,
       "name": "Wallpaper Engine",
-      "playtime_forever_min": 9876,
-      "playtime_2weeks_min": 264,
-      "rtime_last_played": 1798024129,
+      "playtime_forever_min": 9878,
+      "playtime_2weeks_min": 266,
+      "rtime_last_played": 1798115780,
       "img_icon_url": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d",
       "totalAchievements": 17,
       "unlockedAchievements": 5,
@@ -16144,6 +16144,587 @@
       ]
     },
     {
+      "appid": 1235140,
+      "name": "Yakuza: Like a Dragon",
+      "playtime_forever_min": 1696,
+      "playtime_2weeks_min": 1616,
+      "rtime_last_played": 1798144646,
+      "img_icon_url": "2dd517dc392377291d18d89722d26f737795829d",
+      "totalAchievements": 63,
+      "unlockedAchievements": 8,
+      "percent": 13,
+      "completed": false,
+      "achievements": [
+        {
+          "name": "YAZAWA_PLATINUM",
+          "displayName": "El nuevo dragón",
+          "description": "Has obtenido todos los logros.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/2a976280a73e1083434a6de2b18c3cf7c3ad61f8.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_MAIN_STORY_1",
+          "displayName": "Todo por la familia",
+          "description": "Has completado el capítulo 1.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/8d6bb2c561475baef8ef0c415b12c1ea16cf76f4.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": true,
+          "unlocktime": 1797636759
+        },
+        {
+          "name": "YAZAWA_MAIN_STORY_2",
+          "displayName": "Tocando fondo",
+          "description": "Has completado el capítulo 2.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/d787706dcad980550c57fbc9380774caffca6276.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": true,
+          "unlocktime": 1797763948
+        },
+        {
+          "name": "YAZAWA_MAIN_STORY_3",
+          "displayName": "Héroes y villanos",
+          "description": "Has completado el capítulo 3.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/646eeb59a22badfcde2fafa99dffcffb4ee6c65b.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": true,
+          "unlocktime": 1797801927
+        },
+        {
+          "name": "YAZAWA_MAIN_STORY_4",
+          "displayName": "Con la soga al cuello",
+          "description": "Has completado el capítulo 4.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/8958219ca8f8c67fd4f364ebd6ad84caf4c664eb.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": true,
+          "unlocktime": 1797953798
+        },
+        {
+          "name": "YAZAWA_MAIN_STORY_5",
+          "displayName": "Cortina de humo",
+          "description": "Has completado el capítulo 5.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/19359d24f924e36ce80e352cd026e2679cd1244c.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_MAIN_STORY_6",
+          "displayName": "Ignición",
+          "description": "Has completado el capítulo 6.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/2e7581615b037f993feadc0916bda29215d441f5.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_MAIN_STORY_7",
+          "displayName": "Tres arañas",
+          "description": "Has completado el capítulo 7.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/0907d031a16f8f31034f77f6e5274de7017ed71c.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_MAIN_STORY_8",
+          "displayName": "Hombre de Estado",
+          "description": "Has completado el capítulo 8.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/e03a7926c77fb1c9f6961fa876117a4237c3e455.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_MAIN_STORY_9",
+          "displayName": "Es hora de hablar",
+          "description": "Has completado el capítulo 9.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/d271d145a8ce56a112b8e23dc687313dbe3da827.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_MAIN_STORY_10",
+          "displayName": "Iluminaciones",
+          "description": "Has completado el capítulo 10.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f38103776ca89e5605b89a2d6b8a3a6de599788d.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_MAIN_STORY_11",
+          "displayName": "Dragón agitado",
+          "description": "Has completado el capítulo 11.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/0031706e9582699ccc9e4d1093c2ceba53305ffc.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_MAIN_STORY_12",
+          "displayName": "El fin de una era",
+          "description": "Has completado el capítulo 12.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/8244ebaa84a879e23eea5a640a732ba5b20bec90.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_MAIN_STORY_13",
+          "displayName": "El destino de nuestros padres",
+          "description": "Has completado el capítulo 13.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/2f6cb95ead1202b981a2ae9be89f3aa8b3109924.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_MAIN_STORY_14",
+          "displayName": "Pasando el testigo",
+          "description": "Has completado el capítulo 14.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/3a7086fa8d7800805cefafefbd3859d5bebb05fa.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_MAIN_STORY_CLEAR",
+          "displayName": "Gracias",
+          "description": "Has completado el último capítulo.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/078974ba90fa45cb0efc2165cd7ed153f5d70f94.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_SUBSTORY_A",
+          "displayName": "Historias que contar",
+          "description": "Has completado 10 historias secundarias.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/0f7c2316f092692ee152d0ac59fd20f2e2bc935b.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": true,
+          "unlocktime": 1797953492
+        },
+        {
+          "name": "YAZAWA_SUBSTORY_B",
+          "displayName": "Historias que vivir",
+          "description": "Has completado 20 historias secundarias.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/b63ebd791c1dd25ae86b3b0727541dc6cc885ae2.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_SUBSTORY_C",
+          "displayName": "Historias de las calles",
+          "description": "Has completado 40 historias secundarias.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/d8c482c4ca6a098ff7559a8293ecf63e75be8594.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_KIZUNA_NANBA",
+          "displayName": "Amigos en los bajos fondos",
+          "description": "Has alcanzado el máximo nivel de vínculo con Nanba.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/84e01b5fe5fc5a44325480fbb8a0d00471c5bcff.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_KIZUNA_ADACHI",
+          "displayName": "Amigos en el cuerpo",
+          "description": "Has alcanzado el máximo nivel de vínculo con Adachi.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/59cb7ff7db7f76a70f7f66a716a77f79e61b8dd2.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_KIZUNA_SAEKO",
+          "displayName": "Amigas del alma",
+          "description": "Has alcanzado el máximo nivel de vínculo con Saeko.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/fcc880c6d745c9b4c4f3d7b5d2462a5a45a57370.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_KIZUNA_HAN",
+          "displayName": "Amigos con caras familiares",
+          "description": "Has alcanzado el máximo nivel de vínculo con Joon-gi Han.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/00f514c96585a463e5af041a469d74453d1bb41c.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_KIZUNA_CHO",
+          "displayName": "Amigos en la banda",
+          "description": "Has alcanzado el máximo nivel de vínculo con Zhao.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/c1a6e5d7c3ef8be6d6668bfa2fad66d2f0d802d4.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_KIZUNA_ERI",
+          "displayName": "Amigos del curro",
+          "description": "Has alcanzado el máximo nivel de vínculo con Eri.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/2fdee64dcb4403d301e0eafb8b53f3e8e27fe462.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_PARTY_TALK_A",
+          "displayName": "Conversaciones de sobremesa",
+          "description": "Has visto más de 20 conversaciones informales.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/062b4f94c5cf2ae8b38fc5656a5dcc702406bb07.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_PART_TIME_RANK_A",
+          "displayName": "Una nueva leyenda",
+          "description": "Has subido al rango laboral Héroe sénior.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/e51be2c01a03185270d25b9bc4596881f159e8ad.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_PART_TIME_RANK_B",
+          "displayName": "Un nuevo héroe",
+          "description": "Has subido al rango laboral Héroe ejecutivo.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/4b5321050b3de724b803339ab0bb03e8f3bffa51.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_KASUGA_LEVEL_A",
+          "displayName": "Dragón latente",
+          "description": "Has subido a Kasuga al nivel 10.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/fbf248a186fd7ad8cd25a24e813adfa077951a64.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": true,
+          "unlocktime": 1797643178
+        },
+        {
+          "name": "YAZAWA_KASUGA_LEVEL_B",
+          "displayName": "Dragón ascendente",
+          "description": "Has subido a Kasuga al nivel 30.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/1972158a1eb1f71d7f4803078ec64bfe3a6da018.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_KASUGA_LEVEL_C",
+          "displayName": "Dragón poderoso",
+          "description": "Has subido a Kasuga al nivel 50.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/8810566620975e21384291746007f3d020411015.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_KASUGA_LEVEL_D",
+          "displayName": "Ryu Ga Gotoku",
+          "description": "Has subido a Kasuga al nivel 70.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/80ba72a92b67b4cf0ddf9dc0109ac588755475e7.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_KASUGA_NINGENRYOKU_MAX",
+          "displayName": "Hombre hecho y derecho",
+          "description": "Has aumentado uno de los rasgos de personalidad de Kasuga al máximo.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/d736740b115f2471491910a41b5659640850906f.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_KASUGA_NINGENRYOKU_ALL_MAX",
+          "displayName": "Superhombre",
+          "description": "Has aumentado todos los rasgos de personalidad de Kasuga al máximo.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/1174138b65b61daff9e9b8919328e9d11d8145ae.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_JOB_CHANGE_A",
+          "displayName": "Culo de mal asiento",
+          "description": "Has hecho que Kasuga pase por tres trabajos además del inicial.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/99cf55634ad380bacce95929a057d0a37b76f20d.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_JOB_CHANGE_B",
+          "displayName": "Maestro de los currículums",
+          "description": "Has hecho que Kasuga pase por ocho trabajos además del inicial.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/01d1762f427e594e605258b0bfb56bf9c9a1a76f.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_JOB_CHANGE_C",
+          "displayName": "Orientación laboral",
+          "description": "Has cambiado de trabajo a los cuatro miembros del equipo y has ganado una batalla.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/5fb6e380bd44776dd39ac16431e120ab7b231238.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_JOB_MASTER_A",
+          "displayName": "Profesional",
+          "description": "Has alcanzado el máximo rango laboral de un trabajo.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/9fad424a8de29b8946b09d6766a75891a8e6069b.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_JOB_MASTER_B",
+          "displayName": "Polifacético",
+          "description": "Has alcanzado el máximo rango laboral de tres trabajos.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/7f4e6444db2ff7d2d34ac3f2fe541b19cde873e4.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_JOB_MASTER_C",
+          "displayName": "Erudito",
+          "description": "Has alcanzado el máximo rango laboral de siete trabajos.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/cc2965db49d9fcab798f0bb83b3ee159e4cd3c39.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_BUKI_C",
+          "displayName": "Trasteando en el taller",
+          "description": "Has hecho diez piezas de equipamiento en el Taller Romance.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f18fb454944fb669b4a3e0ceae21681f47922df1.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_BUKI_ROMAN_SEISAKUJO",
+          "displayName": "Amor por la forja",
+          "description": "Has mejorado todo el equipamiento en el Taller Romance.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/8f9cb06d8352e58f29aa6331a8995884c6ca0aae.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_BUKI_COLLECTOR_A",
+          "displayName": "Fanático del equipamiento",
+          "description": "Has conseguido más de 100 piezas de equipamiento.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/94933da0df5bce6c6db20e4510431d82a6f01450.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_BUKI_COLLECTOR_B",
+          "displayName": "Coleccionista de equipamiento",
+          "description": "Has conseguido más de 200 piezas de equipamiento.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/b146b9f24b3da003600aa324b21dc9f0c58c00b3.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/434b40b679bdc1ca13072668afe79e602957fc14.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_SUJIMON_A",
+          "displayName": "Llegaré a ser el mejor",
+          "description": "¡Has registrado más de 100 Sujimon en la Sujidex!",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/ed2b1dd46ff6f5da0bc090ca6b2c2242a802457c.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_SUJIMON_B",
+          "displayName": "Hazte con todos",
+          "description": "¡Has registrado más de 200 Sujimon en la Sujidex!",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/c01875c3c50aa899de09363655b818c0230e0b21.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_DELIHELP_A",
+          "displayName": "Repartetortas",
+          "description": "Has llamado a Mercenarios 30 veces.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/61f86d5f3c7049b2b28a4fd7c9bb422b7df6bc8d.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_DUNGEON_ALL_CLEAR",
+          "displayName": "El heredero de la leyenda",
+          "description": "Has vencido en la arena de batalla de Sotenbori.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/b136f7a808775f8edcb39bcadbd7a84a1bbd0213.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_DUNGEON_FINAL_MILLENNIUM",
+          "displayName": "Amo de tus sueños",
+          "description": "Has completado la última mazmorra de la Aventura prémium.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/e58e0c5328d074949d7a21d9c5ec8afc0ab1f113.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_JUNTAKUNA_SHIKIN",
+          "displayName": "El dinero da la felicidad",
+          "description": "El capital de la empresa de Kasuga ha superado los diez billones de yenes.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/6b360b8d6b654ed219db748677736c6456fbe49a.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_OWN_BUILDING",
+          "displayName": "Prospección del terreno",
+          "description": "Has trasladado la empresa de Kasuga a unas nuevas oficinas.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/db8d12463382a639c5b67885bc0b8f5e2782e53b.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_MANAGEMENT_STORY_ALL_CLEAR",
+          "displayName": "Poder presidencial",
+          "description": "Has convertido la empresa de Kasuga en la número uno de Yokohama.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/de4d18e1149b17a1cc4e7dce3ffa3c683a1d53a2.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_M_AND_A",
+          "displayName": "Ejecutivo agresivo",
+          "description": "Has comprado más de diez empresas.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/be8a71d0b203510a8b8e293152365a05dc6b8c2e.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/434b40b679bdc1ca13072668afe79e602957fc14.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_PLAY_ALL_SPOT",
+          "displayName": "Hombre de mundo",
+          "description": "Has jugado a más de diez minijuegos.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/6ebbd4861e47b807ea579647d7a158201e571b63.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": true,
+          "unlocktime": 1797947586
+        },
+        {
+          "name": "YAZAWA_QUALIFICATION_A",
+          "displayName": "Titulitis",
+          "description": "Has obtenido más de diez certificados de formación profesional.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/70822d9660e6b6ea606f869dab87008eee3d6a60.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_DRAGON_CART_ALL_CLAER",
+          "displayName": "It's-a me... Ichiban!",
+          "description": "Has ganado todas las copas y carreras de rival de Dragon Kart.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/9acec0eaae2ef76d905cc7037ebda2151088f3ee.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_HOMELESS_ALL_CLAER",
+          "displayName": "Héroe recogelatas",
+          "description": "Has completado todos los niveles de Recogelatas.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/33dfe194717f2cdd5902ad63d0c5058a575e46d4.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": true,
+          "unlocktime": 1797768827
+        },
+        {
+          "name": "YAZAWA_MEIGAZA_ALL_CLEAR",
+          "displayName": "Hasta los créditos",
+          "description": "Has visto todas las películas del cine sin dormirte.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/9f266a24196d23b6721536706d676b5658828815.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_SPRING_NA_HOUGEKI",
+          "displayName": "Jugando con fuego",
+          "description": "Has tenido relaciones íntimas con más de dos personajes femeninos.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/e2756a6f938f5c0c5903d5dc9720abfcecbee4c8.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_NIGINIGI_COMPLETE",
+          "displayName": "Puf... qué buf buf",
+          "description": "Has encontrado a todas las personas que pueden darte un buf buf.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f44104b454cb635ddab9044c65355bcdef3d85d8.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_UNKNOWN_A",
+          "displayName": "Pelea accidentada",
+          "description": "Alguien ha sido atropellado en medio de una batalla.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/2152236e70f439b74d5d3bf89b34e1480d5ebf78.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_UNKNOWN_B",
+          "displayName": "¡Sorpresa!",
+          "description": "Ha salido un bicho raro de una caja fuerte por primera vez.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/84cbf2863488696fc68f1ea49969d9a3a58fd0e8.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        },
+        {
+          "name": "YAZAWA_EX_DENSETSU_HA_KURIKESU",
+          "displayName": "Victoria del milenio",
+          "description": "Completa la verdadera Torre Millennium final.",
+          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/4c77b45c00944d54af1a703ea472109aaa5cd9c1.jpg",
+          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
+          "achieved": false,
+          "unlocktime": 0
+        }
+      ]
+    },
+    {
       "appid": 1161590,
       "name": "Punch Club 2: Fast Forward",
       "playtime_forever_min": 1655,
@@ -17904,587 +18485,6 @@
           "description": "Mejora una torre hasta el nivel 12.",
           "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2934220/96771f23a2dba1dda2bfa01daafee2dd6cc7c861.jpg",
           "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2934220/4019de1200be9764cdfe7476ae144dbcf2184ed7.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        }
-      ]
-    },
-    {
-      "appid": 1235140,
-      "name": "Yakuza: Like a Dragon",
-      "playtime_forever_min": 1468,
-      "playtime_2weeks_min": 1389,
-      "rtime_last_played": 1797968659,
-      "img_icon_url": "2dd517dc392377291d18d89722d26f737795829d",
-      "totalAchievements": 63,
-      "unlockedAchievements": 8,
-      "percent": 13,
-      "completed": false,
-      "achievements": [
-        {
-          "name": "YAZAWA_PLATINUM",
-          "displayName": "El nuevo dragón",
-          "description": "Has obtenido todos los logros.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/2a976280a73e1083434a6de2b18c3cf7c3ad61f8.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_MAIN_STORY_1",
-          "displayName": "Todo por la familia",
-          "description": "Has completado el capítulo 1.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/8d6bb2c561475baef8ef0c415b12c1ea16cf76f4.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": true,
-          "unlocktime": 1797636759
-        },
-        {
-          "name": "YAZAWA_MAIN_STORY_2",
-          "displayName": "Tocando fondo",
-          "description": "Has completado el capítulo 2.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/d787706dcad980550c57fbc9380774caffca6276.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": true,
-          "unlocktime": 1797763948
-        },
-        {
-          "name": "YAZAWA_MAIN_STORY_3",
-          "displayName": "Héroes y villanos",
-          "description": "Has completado el capítulo 3.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/646eeb59a22badfcde2fafa99dffcffb4ee6c65b.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": true,
-          "unlocktime": 1797801927
-        },
-        {
-          "name": "YAZAWA_MAIN_STORY_4",
-          "displayName": "Con la soga al cuello",
-          "description": "Has completado el capítulo 4.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/8958219ca8f8c67fd4f364ebd6ad84caf4c664eb.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": true,
-          "unlocktime": 1797953798
-        },
-        {
-          "name": "YAZAWA_MAIN_STORY_5",
-          "displayName": "Cortina de humo",
-          "description": "Has completado el capítulo 5.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/19359d24f924e36ce80e352cd026e2679cd1244c.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_MAIN_STORY_6",
-          "displayName": "Ignición",
-          "description": "Has completado el capítulo 6.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/2e7581615b037f993feadc0916bda29215d441f5.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_MAIN_STORY_7",
-          "displayName": "Tres arañas",
-          "description": "Has completado el capítulo 7.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/0907d031a16f8f31034f77f6e5274de7017ed71c.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_MAIN_STORY_8",
-          "displayName": "Hombre de Estado",
-          "description": "Has completado el capítulo 8.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/e03a7926c77fb1c9f6961fa876117a4237c3e455.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_MAIN_STORY_9",
-          "displayName": "Es hora de hablar",
-          "description": "Has completado el capítulo 9.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/d271d145a8ce56a112b8e23dc687313dbe3da827.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_MAIN_STORY_10",
-          "displayName": "Iluminaciones",
-          "description": "Has completado el capítulo 10.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f38103776ca89e5605b89a2d6b8a3a6de599788d.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_MAIN_STORY_11",
-          "displayName": "Dragón agitado",
-          "description": "Has completado el capítulo 11.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/0031706e9582699ccc9e4d1093c2ceba53305ffc.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_MAIN_STORY_12",
-          "displayName": "El fin de una era",
-          "description": "Has completado el capítulo 12.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/8244ebaa84a879e23eea5a640a732ba5b20bec90.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_MAIN_STORY_13",
-          "displayName": "El destino de nuestros padres",
-          "description": "Has completado el capítulo 13.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/2f6cb95ead1202b981a2ae9be89f3aa8b3109924.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_MAIN_STORY_14",
-          "displayName": "Pasando el testigo",
-          "description": "Has completado el capítulo 14.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/3a7086fa8d7800805cefafefbd3859d5bebb05fa.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_MAIN_STORY_CLEAR",
-          "displayName": "Gracias",
-          "description": "Has completado el último capítulo.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/078974ba90fa45cb0efc2165cd7ed153f5d70f94.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_SUBSTORY_A",
-          "displayName": "Historias que contar",
-          "description": "Has completado 10 historias secundarias.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/0f7c2316f092692ee152d0ac59fd20f2e2bc935b.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": true,
-          "unlocktime": 1797953492
-        },
-        {
-          "name": "YAZAWA_SUBSTORY_B",
-          "displayName": "Historias que vivir",
-          "description": "Has completado 20 historias secundarias.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/b63ebd791c1dd25ae86b3b0727541dc6cc885ae2.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_SUBSTORY_C",
-          "displayName": "Historias de las calles",
-          "description": "Has completado 40 historias secundarias.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/d8c482c4ca6a098ff7559a8293ecf63e75be8594.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_KIZUNA_NANBA",
-          "displayName": "Amigos en los bajos fondos",
-          "description": "Has alcanzado el máximo nivel de vínculo con Nanba.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/84e01b5fe5fc5a44325480fbb8a0d00471c5bcff.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_KIZUNA_ADACHI",
-          "displayName": "Amigos en el cuerpo",
-          "description": "Has alcanzado el máximo nivel de vínculo con Adachi.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/59cb7ff7db7f76a70f7f66a716a77f79e61b8dd2.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_KIZUNA_SAEKO",
-          "displayName": "Amigas del alma",
-          "description": "Has alcanzado el máximo nivel de vínculo con Saeko.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/fcc880c6d745c9b4c4f3d7b5d2462a5a45a57370.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_KIZUNA_HAN",
-          "displayName": "Amigos con caras familiares",
-          "description": "Has alcanzado el máximo nivel de vínculo con Joon-gi Han.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/00f514c96585a463e5af041a469d74453d1bb41c.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_KIZUNA_CHO",
-          "displayName": "Amigos en la banda",
-          "description": "Has alcanzado el máximo nivel de vínculo con Zhao.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/c1a6e5d7c3ef8be6d6668bfa2fad66d2f0d802d4.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_KIZUNA_ERI",
-          "displayName": "Amigos del curro",
-          "description": "Has alcanzado el máximo nivel de vínculo con Eri.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/2fdee64dcb4403d301e0eafb8b53f3e8e27fe462.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_PARTY_TALK_A",
-          "displayName": "Conversaciones de sobremesa",
-          "description": "Has visto más de 20 conversaciones informales.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/062b4f94c5cf2ae8b38fc5656a5dcc702406bb07.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_PART_TIME_RANK_A",
-          "displayName": "Una nueva leyenda",
-          "description": "Has subido al rango laboral Héroe sénior.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/e51be2c01a03185270d25b9bc4596881f159e8ad.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_PART_TIME_RANK_B",
-          "displayName": "Un nuevo héroe",
-          "description": "Has subido al rango laboral Héroe ejecutivo.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/4b5321050b3de724b803339ab0bb03e8f3bffa51.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_KASUGA_LEVEL_A",
-          "displayName": "Dragón latente",
-          "description": "Has subido a Kasuga al nivel 10.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/fbf248a186fd7ad8cd25a24e813adfa077951a64.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": true,
-          "unlocktime": 1797643178
-        },
-        {
-          "name": "YAZAWA_KASUGA_LEVEL_B",
-          "displayName": "Dragón ascendente",
-          "description": "Has subido a Kasuga al nivel 30.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/1972158a1eb1f71d7f4803078ec64bfe3a6da018.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_KASUGA_LEVEL_C",
-          "displayName": "Dragón poderoso",
-          "description": "Has subido a Kasuga al nivel 50.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/8810566620975e21384291746007f3d020411015.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_KASUGA_LEVEL_D",
-          "displayName": "Ryu Ga Gotoku",
-          "description": "Has subido a Kasuga al nivel 70.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/80ba72a92b67b4cf0ddf9dc0109ac588755475e7.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_KASUGA_NINGENRYOKU_MAX",
-          "displayName": "Hombre hecho y derecho",
-          "description": "Has aumentado uno de los rasgos de personalidad de Kasuga al máximo.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/d736740b115f2471491910a41b5659640850906f.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_KASUGA_NINGENRYOKU_ALL_MAX",
-          "displayName": "Superhombre",
-          "description": "Has aumentado todos los rasgos de personalidad de Kasuga al máximo.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/1174138b65b61daff9e9b8919328e9d11d8145ae.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_JOB_CHANGE_A",
-          "displayName": "Culo de mal asiento",
-          "description": "Has hecho que Kasuga pase por tres trabajos además del inicial.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/99cf55634ad380bacce95929a057d0a37b76f20d.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_JOB_CHANGE_B",
-          "displayName": "Maestro de los currículums",
-          "description": "Has hecho que Kasuga pase por ocho trabajos además del inicial.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/01d1762f427e594e605258b0bfb56bf9c9a1a76f.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_JOB_CHANGE_C",
-          "displayName": "Orientación laboral",
-          "description": "Has cambiado de trabajo a los cuatro miembros del equipo y has ganado una batalla.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/5fb6e380bd44776dd39ac16431e120ab7b231238.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_JOB_MASTER_A",
-          "displayName": "Profesional",
-          "description": "Has alcanzado el máximo rango laboral de un trabajo.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/9fad424a8de29b8946b09d6766a75891a8e6069b.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_JOB_MASTER_B",
-          "displayName": "Polifacético",
-          "description": "Has alcanzado el máximo rango laboral de tres trabajos.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/7f4e6444db2ff7d2d34ac3f2fe541b19cde873e4.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_JOB_MASTER_C",
-          "displayName": "Erudito",
-          "description": "Has alcanzado el máximo rango laboral de siete trabajos.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/cc2965db49d9fcab798f0bb83b3ee159e4cd3c39.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_BUKI_C",
-          "displayName": "Trasteando en el taller",
-          "description": "Has hecho diez piezas de equipamiento en el Taller Romance.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f18fb454944fb669b4a3e0ceae21681f47922df1.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_BUKI_ROMAN_SEISAKUJO",
-          "displayName": "Amor por la forja",
-          "description": "Has mejorado todo el equipamiento en el Taller Romance.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/8f9cb06d8352e58f29aa6331a8995884c6ca0aae.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_BUKI_COLLECTOR_A",
-          "displayName": "Fanático del equipamiento",
-          "description": "Has conseguido más de 100 piezas de equipamiento.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/94933da0df5bce6c6db20e4510431d82a6f01450.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_BUKI_COLLECTOR_B",
-          "displayName": "Coleccionista de equipamiento",
-          "description": "Has conseguido más de 200 piezas de equipamiento.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/b146b9f24b3da003600aa324b21dc9f0c58c00b3.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/434b40b679bdc1ca13072668afe79e602957fc14.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_SUJIMON_A",
-          "displayName": "Llegaré a ser el mejor",
-          "description": "¡Has registrado más de 100 Sujimon en la Sujidex!",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/ed2b1dd46ff6f5da0bc090ca6b2c2242a802457c.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_SUJIMON_B",
-          "displayName": "Hazte con todos",
-          "description": "¡Has registrado más de 200 Sujimon en la Sujidex!",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/c01875c3c50aa899de09363655b818c0230e0b21.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_DELIHELP_A",
-          "displayName": "Repartetortas",
-          "description": "Has llamado a Mercenarios 30 veces.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/61f86d5f3c7049b2b28a4fd7c9bb422b7df6bc8d.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_DUNGEON_ALL_CLEAR",
-          "displayName": "El heredero de la leyenda",
-          "description": "Has vencido en la arena de batalla de Sotenbori.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/b136f7a808775f8edcb39bcadbd7a84a1bbd0213.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_DUNGEON_FINAL_MILLENNIUM",
-          "displayName": "Amo de tus sueños",
-          "description": "Has completado la última mazmorra de la Aventura prémium.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/e58e0c5328d074949d7a21d9c5ec8afc0ab1f113.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_JUNTAKUNA_SHIKIN",
-          "displayName": "El dinero da la felicidad",
-          "description": "El capital de la empresa de Kasuga ha superado los diez billones de yenes.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/6b360b8d6b654ed219db748677736c6456fbe49a.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_OWN_BUILDING",
-          "displayName": "Prospección del terreno",
-          "description": "Has trasladado la empresa de Kasuga a unas nuevas oficinas.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/db8d12463382a639c5b67885bc0b8f5e2782e53b.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_MANAGEMENT_STORY_ALL_CLEAR",
-          "displayName": "Poder presidencial",
-          "description": "Has convertido la empresa de Kasuga en la número uno de Yokohama.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/de4d18e1149b17a1cc4e7dce3ffa3c683a1d53a2.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_M_AND_A",
-          "displayName": "Ejecutivo agresivo",
-          "description": "Has comprado más de diez empresas.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/be8a71d0b203510a8b8e293152365a05dc6b8c2e.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/434b40b679bdc1ca13072668afe79e602957fc14.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_PLAY_ALL_SPOT",
-          "displayName": "Hombre de mundo",
-          "description": "Has jugado a más de diez minijuegos.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/6ebbd4861e47b807ea579647d7a158201e571b63.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": true,
-          "unlocktime": 1797947586
-        },
-        {
-          "name": "YAZAWA_QUALIFICATION_A",
-          "displayName": "Titulitis",
-          "description": "Has obtenido más de diez certificados de formación profesional.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/70822d9660e6b6ea606f869dab87008eee3d6a60.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_DRAGON_CART_ALL_CLAER",
-          "displayName": "It's-a me... Ichiban!",
-          "description": "Has ganado todas las copas y carreras de rival de Dragon Kart.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/9acec0eaae2ef76d905cc7037ebda2151088f3ee.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_HOMELESS_ALL_CLAER",
-          "displayName": "Héroe recogelatas",
-          "description": "Has completado todos los niveles de Recogelatas.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/33dfe194717f2cdd5902ad63d0c5058a575e46d4.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": true,
-          "unlocktime": 1797768827
-        },
-        {
-          "name": "YAZAWA_MEIGAZA_ALL_CLEAR",
-          "displayName": "Hasta los créditos",
-          "description": "Has visto todas las películas del cine sin dormirte.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/9f266a24196d23b6721536706d676b5658828815.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_SPRING_NA_HOUGEKI",
-          "displayName": "Jugando con fuego",
-          "description": "Has tenido relaciones íntimas con más de dos personajes femeninos.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/e2756a6f938f5c0c5903d5dc9720abfcecbee4c8.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_NIGINIGI_COMPLETE",
-          "displayName": "Puf... qué buf buf",
-          "description": "Has encontrado a todas las personas que pueden darte un buf buf.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f44104b454cb635ddab9044c65355bcdef3d85d8.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_UNKNOWN_A",
-          "displayName": "Pelea accidentada",
-          "description": "Alguien ha sido atropellado en medio de una batalla.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/2152236e70f439b74d5d3bf89b34e1480d5ebf78.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_UNKNOWN_B",
-          "displayName": "¡Sorpresa!",
-          "description": "Ha salido un bicho raro de una caja fuerte por primera vez.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/84cbf2863488696fc68f1ea49969d9a3a58fd0e8.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
-          "achieved": false,
-          "unlocktime": 0
-        },
-        {
-          "name": "YAZAWA_EX_DENSETSU_HA_KURIKESU",
-          "displayName": "Victoria del milenio",
-          "description": "Completa la verdadera Torre Millennium final.",
-          "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/4c77b45c00944d54af1a703ea472109aaa5cd9c1.jpg",
-          "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1235140/f1fcdfeed8018635649bd17e14e0e10b4322d7d1.jpg",
           "achieved": false,
           "unlocktime": 0
         }
