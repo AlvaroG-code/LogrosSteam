@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-25T11:11:14.022Z",
+  "lastSync": "2026-12-26T10:41:17.888Z",
   "games": [
     {
       "appid": 359550,
@@ -3488,7 +3488,7 @@
       "name": "Wallpaper Engine",
       "playtime_forever_min": 9878,
       "playtime_2weeks_min": 266,
-      "rtime_last_played": 1798115780,
+      "rtime_last_played": 1798209348,
       "img_icon_url": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d",
       "totalAchievements": 17,
       "unlockedAchievements": 5,
@@ -15683,7 +15683,7 @@
       "appid": 1808500,
       "name": "ARC Raiders",
       "playtime_forever_min": 1972,
-      "playtime_2weeks_min": 25,
+      "playtime_2weeks_min": 0,
       "rtime_last_played": 1797020454,
       "img_icon_url": "c284e73b6f3321864805d66f99924a0da9f0b219",
       "totalAchievements": 50,
@@ -31674,7 +31674,7 @@
       "appid": 1244090,
       "name": "Sea of Stars: Sunset Edition",
       "playtime_forever_min": 627,
-      "playtime_2weeks_min": 388,
+      "playtime_2weeks_min": 325,
       "rtime_last_played": 1798075775,
       "img_icon_url": "529d0f064196911482aeeb8f42ffcc1ff77fed67",
       "totalAchievements": 54,
@@ -32953,7 +32953,7 @@
       "appid": 553850,
       "name": "HELLDIVERS™ 2",
       "playtime_forever_min": 474,
-      "playtime_2weeks_min": 16,
+      "playtime_2weeks_min": 0,
       "rtime_last_played": 1797021874,
       "img_icon_url": "5236dcc5d02b1f7aa199eef56253d20be87baef3",
       "totalAchievements": 38,
