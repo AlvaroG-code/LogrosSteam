@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-26T10:41:17.888Z",
+  "lastSync": "2026-12-27T10:46:12.250Z",
   "games": [
     {
       "appid": 359550,
@@ -3487,7 +3487,7 @@
       "appid": 431960,
       "name": "Wallpaper Engine",
       "playtime_forever_min": 9878,
-      "playtime_2weeks_min": 266,
+      "playtime_2weeks_min": 4,
       "rtime_last_played": 1798209348,
       "img_icon_url": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d",
       "totalAchievements": 17,
@@ -31674,7 +31674,7 @@
       "appid": 1244090,
       "name": "Sea of Stars: Sunset Edition",
       "playtime_forever_min": 627,
-      "playtime_2weeks_min": 325,
+      "playtime_2weeks_min": 128,
       "rtime_last_played": 1798075775,
       "img_icon_url": "529d0f064196911482aeeb8f42ffcc1ff77fed67",
       "totalAchievements": 54,
