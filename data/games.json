@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-29T11:46:50.895Z",
+  "lastSync": "2026-12-30T11:23:17.170Z",
   "games": [
     {
       "appid": 359550,
@@ -16146,9 +16146,9 @@
     {
       "appid": 1235140,
       "name": "Yakuza: Like a Dragon",
-      "playtime_forever_min": 1718,
-      "playtime_2weeks_min": 1638,
-      "rtime_last_played": 1798543924,
+      "playtime_forever_min": 1791,
+      "playtime_2weeks_min": 1711,
+      "rtime_last_played": 1798548302,
       "img_icon_url": "2dd517dc392377291d18d89722d26f737795829d",
       "totalAchievements": 63,
       "unlockedAchievements": 8,
@@ -31674,7 +31674,7 @@
       "appid": 1244090,
       "name": "Sea of Stars: Sunset Edition",
       "playtime_forever_min": 627,
-      "playtime_2weeks_min": 128,
+      "playtime_2weeks_min": 52,
       "rtime_last_played": 1798075775,
       "img_icon_url": "529d0f064196911482aeeb8f42ffcc1ff77fed67",
       "totalAchievements": 54,
